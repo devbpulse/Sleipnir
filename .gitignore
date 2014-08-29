@@ -11,3 +11,5 @@ Frameworks/iOS/Sleipnir.framework/Versions/A/Modules/Sleipnir.swiftmodule
 !Frameworks/iOS/Sleipnir.framework/Versions/A/Modules/Sleipnir.swiftmodule/.gitkeep
 Frameworks/OSX/Sleipnir.framework/Versions/A/Headers/Sleipnir-Swift.h
 Frameworks/iOS/Sleipnir.framework/Versions/A/Headers/Sleipnir-Swift.h
+config.bat
+node_modules
